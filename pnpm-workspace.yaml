@@ -1,0 +1,16 @@
+packages:
+  - apps/*
+allowBuilds:
+  esbuild: true
+  msgpackr-extract: false
+minimumReleaseAgeExclude:
+  - '@rollup/rollup-android-arm-eabi@4.68.9'
+  - '@rollup/rollup-android-x64@4.68.9'
+  - '@rollup/rollup-freebsd-x64@4.68.9'
+  - '@rollup/rollup-linux-arm-gnueabihf@4.68.9'
+  - '@rollup/rollup-linux-loong64-musl@4.68.9'
+  - '@rollup/rollup-linux-ppc64-gnu@4.68.9'
+  - '@rollup/rollup-openbsd-x64@4.68.9'
+  - '@rollup/rollup-openharmony-arm64@4.68.9'
+  - '@rollup/rollup-win32-x64-gnu@4.68.9'
+  - '@rollup/rollup-win32-x64-msvc@4.68.9'

@@ -1,0 +1,11 @@
+node_modules/
+.turbo/
+dist/
+build/
+coverage/
+.env
+data/
+*.log
+.DS_Store
+
+*.swp
